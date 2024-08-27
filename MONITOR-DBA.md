@@ -1,8 +1,8 @@
 Sistema de Monitoreo de Servidores y Bases de Datos.
 
-_Soy DBA certificado con más de 25 años de experiencia, además de ingeniero de software en varios lenguajes y arquitecturas._
+**_Soy DBA certificado con más de 25 años de experiencia, además de ingeniero de software en varios lenguajes y arquitecturas._**
 
-Donde he prestado mis servicios he dejado mi sistema (no tiene licencia o costo) y  que es la base de mi trabajo como DBA 
+**Donde he prestado mis servicios he dejado mi sistema (no tiene licencia o costo) y  que es la base de mi trabajo como DBA **
 
 Monitoreo en Tiempo Real: Supervisión continua de servidores y bases de datos, con alertas configurables.
 Reportes y Análisis: Generación de reportes detallados sobre el uso de recursos, rendimiento, y posibles mejoras.
