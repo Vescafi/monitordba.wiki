@@ -6,7 +6,7 @@ Sistema de Monitoreo de Servidores y Bases de Datos.
 
 Monitoreo en Tiempo Real: Supervisión continua de servidores y bases de datos, con alertas configurables.
 Reportes y Análisis: Generación de reportes detallados sobre el uso de recursos, rendimiento, y posibles mejoras.
-Integración con Múltiples Plataformas: Compatible con bases de datos como SQL Server, Oracle, MySQL, PostgreSQL, entre otras.
+Integración con Múltiples Plataformas: Compatible con bases de datos como SQL Server, Oracle,DB2,SYBASE, MySQL, PostgreSQL, entre otras.
 Gestión de Incidentes: Registro y resolución de problemas con seguimiento del historial de incidentes.
 Interfaz Intuitiva: Gráficos y dashboards personalizables para visualizar la información clave de manera eficiente.
 Envío de alertas por correo electrónico.
