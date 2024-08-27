@@ -2,7 +2,9 @@ Sistema de Monitoreo de Servidores y Bases de Datos
 
 Este proyecto está diseñado para proporcionar una solución integral de monitoreo para servidores y bases de datos en diversos entornos. El sistema permite supervisar el rendimiento de las bases de datos, identificar cuellos de botella, optimizar procesos, y gestionar de manera eficiente los recursos del servidor. Con un enfoque en la prevención proactiva y la rápida resolución de problemas, esta herramienta es ideal para garantizar la estabilidad y el rendimiento óptimo de los sistemas de TI.
 
-Motores que administra
+Motores que administra hasta ahora:
+
+
 ![image](https://github.com/user-attachments/assets/a88c6228-3315-46b4-ac10-d4b2cfdd97f8)
 
 ![image](https://github.com/user-attachments/assets/664e752f-2d5e-4a2f-83ff-7cb041a58c62)
