@@ -1,5 +1,7 @@
-Sistema de Monitoreo de Servidores y Bases de Datos
+Sistema de Monitoreo de Servidores y Bases de Datos.
+
 _Soy DBA certificado con más de 25 años de experiencia, además de ingeniero de software en varios lenguajes y arquitecturas._
+
 
 Este proyecto está diseñado para proporcionar una solución integral de monitoreo para servidores y bases de datos en diversos entornos. El sistema permite supervisar el rendimiento de las bases de datos, identificar cuellos de botella, optimizar procesos, y gestionar de manera eficiente los recursos del servidor. Con un enfoque en la prevención proactiva y la rápida resolución de problemas, esta herramienta es ideal para garantizar la estabilidad y el rendimiento óptimo de los sistemas de TI.
 
