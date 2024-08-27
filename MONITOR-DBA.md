@@ -24,6 +24,10 @@ Motores que administra hasta ahora:
 
 ![image](https://github.com/user-attachments/assets/a88c6228-3315-46b4-ac10-d4b2cfdd97f8)
 
+
+Algunas impresiones de pantalla del sistema.
+
+
 ![image](https://github.com/user-attachments/assets/664e752f-2d5e-4a2f-83ff-7cb041a58c62)
 
 ![image](https://github.com/user-attachments/assets/d693739f-09be-4d57-8df5-db3b548d35ef)
