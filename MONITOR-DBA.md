@@ -2,17 +2,21 @@ Sistema de Monitoreo de Servidores y Bases de Datos.
 
 _Soy DBA certificado con más de 25 años de experiencia, además de ingeniero de software en varios lenguajes y arquitecturas._
 
+Donde he prestado mis servicios he dejado mi sistema (no tiene licencia o costo) y  que es la base de mi trabajo como DBA 
 
-He diseñado y desarrollado este proyecto para proporcionar una solución integral de monitoreo para servidores y bases de datos en diversos entornos.
-El sistema permite supervisar el rendimiento de las bases de datos, identificar cuellos de botella, optimizar procesos, y gestionar de manera eficiente los recursos del servidor. Con un enfoque en la prevención proactiva y la rápida resolución de problemas, esta herramienta es ideal para garantizar la estabilidad y el rendimiento óptimo de los sistemas de TI.
-
-Características Clave:
 Monitoreo en Tiempo Real: Supervisión continua de servidores y bases de datos, con alertas configurables.
 Reportes y Análisis: Generación de reportes detallados sobre el uso de recursos, rendimiento, y posibles mejoras.
 Integración con Múltiples Plataformas: Compatible con bases de datos como SQL Server, Oracle, MySQL, PostgreSQL, entre otras.
 Gestión de Incidentes: Registro y resolución de problemas con seguimiento del historial de incidentes.
 Interfaz Intuitiva: Gráficos y dashboards personalizables para visualizar la información clave de manera eficiente.
 Envío de alertas por correo electrónico.
+
+
+He diseñado y desarrollado este proyecto para proporcionar una solución integral de monitoreo para servidores y bases de datos en diversos entornos.
+El sistema permite supervisar el rendimiento de las bases de datos, identificar cuellos de botella, optimizar procesos, y gestionar de manera eficiente los recursos del servidor. Con un enfoque en la prevención proactiva y la rápida resolución de problemas, esta herramienta es ideal para garantizar la estabilidad y el rendimiento óptimo de los sistemas de TI.
+
+ 
+
 
 
 Motores que administra hasta ahora:
