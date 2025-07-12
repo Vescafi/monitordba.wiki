@@ -66,3 +66,8 @@ Google Cloud Platform (GCP)
 Oracle Cloud Infrastructure (OCI)
 
 Otras nubes públicas o privadas
+
+
+Gracias por visitar este proyecto y por tu interés en MONITOR DBA. Estoy siempre abierto a comentarios, mejoras y colaboraciones que puedan enriquecer esta herramienta y ayudar a más profesionales de TI a mantener sus sistemas estables y eficientes.
+
+Si tienes alguna sugerencia, duda o quieres contribuir, no dudes en ponerte en contacto a través de [GitHub](https://github.com/Vescafi) o dejar tus comentarios en el repositorio.
