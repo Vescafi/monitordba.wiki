@@ -21,6 +21,8 @@ Google Cloud Platform (GCP)
 
 Oracle Cloud Infrastructure (OCI)
 
+ATLAS (MONGO)
+
 Otras nubes públicas y privadas
 
 Gestión de Incidentes: Registro y seguimiento de eventos y problemas con su historial para una rápida resolución.
@@ -56,8 +58,7 @@ PostgreSQL
 
 MongoDB
 
-Nubes actualmente soportadas
-Microsoft Azure
+Microsoft Azure (AZURE)
 
 Amazon Web Services (AWS)
 
