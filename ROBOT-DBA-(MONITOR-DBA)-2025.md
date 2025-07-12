@@ -65,6 +65,8 @@ Google Cloud Platform (GCP)
 
 Oracle Cloud Infrastructure (OCI)
 
+ATLAS (MONGO)
+
 Otras nubes públicas o privadas
 
 
