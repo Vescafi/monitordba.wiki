@@ -1,7 +1,7 @@
 MONITOR DBA
 julio de 2025
 
-Sistema de Monitoreo de Servidores y Bases de Datos
+Sistema de Monitoreo de Servidores y Bases de Datos <p>
 Soy DBA certificado con más de 25 años de experiencia, además de ingeniero de software en múltiples lenguajes y arquitecturas.
 
 Donde he prestado mis servicios he dejado implementado este sistema (desarrollo propio, sin licencias ni costo) que constituye la base de mi trabajo como DBA.
